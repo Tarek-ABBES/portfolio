@@ -252,3 +252,30 @@ footer p { margin-top: 8px; font-size: 0.9rem; opacity: 0.8; }
 @media (max-width: 760px) {
     .videos { grid-template-columns: 1fr; }
 }
+
+/* Each video shown as its own project */
+.video .info { padding: 14px 16px 18px; }
+
+.video .info h3 { padding: 0; margin-bottom: 6px; }
+
+.video .info p { color: var(--muted); font-size: 0.95rem; }
+
+/* Sub-sections inside a category */
+.subsection-title {
+    font-size: 1.15rem;
+    color: var(--dark);
+    margin: 10px 0 2px;
+}
+
+.subsection-sub { color: var(--muted); margin-bottom: 18px; font-size: 0.95rem; }
+
+.grid + .subsection-title { margin-top: 40px; }
+
+.thumb.logo {
+    background: linear-gradient(135deg, #102a43 0%, #0b6bcb 100%);
+    color: #fff;
+    font-size: 1.5rem;
+    font-weight: 700;
+    text-align: center;
+    padding: 0 20px;
+}
