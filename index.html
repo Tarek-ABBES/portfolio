@@ -3,96 +3,169 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Welcome to My Robotics Projects</title>
-    <link rel="stylesheet" href="styles.css">
+    <title>Tarek ABBES | Robotics Projects Portfolio</title>
+    <link rel="stylesheet" href="site.css">
 </head>
 <body>
-    <header>
+    <header class="topbar">
         <div class="container">
-            <h1>My Robotics Projects Portfolio</h1>
+            <a class="brand" href="#top">Tarek ABBES</a>
+            <nav>
+                <a href="#manipulators">Robot Manipulators</a>
+                <a href="#industrial">Industrial Robots</a>
+                <a href="#control">Control &amp; Embedded</a>
+                <a href="#new">New Project</a>
+            </nav>
         </div>
     </header>
 
-    <main>
-        <div class="container">
-            <section class="projects">
-              
-                <div class="project-box">
-                    <h2>Motion Planning and control of 7 DOF Robot (Franka Emika Panda) using C++</h2>
-                    <img src="robot6.jpg" alt="Franka Emika Panda" class="project-image">
-                    <p>Explore how to control the Franka Emika Panda robot using C++ with an object-oriented programming approach.</p>
-                    <a href="project1.html" class="project-link">See Details</a>
+    <main id="top">
+        <section class="hero">
+            <div class="container">
+                <h1>Tarek ABBES</h1>
+                <p class="role">Robotics &amp; Automation Projects</p>
+                <p class="intro">Robot modeling, motion planning and control, industrial robot simulation, embedded systems and perception.</p>
+                <div class="tags">
+                    <span>C++</span><span>Python</span><span>ROS 2</span><span>ABB RobotStudio</span><span>Fanuc RoboGuide</span><span>RoboDK</span><span>Siemens TIA Portal</span><span>STM32</span>
                 </div>
-
-                <div class="project-box">
-                    <h2>Modeling and Control of 6 DOF Robot (UR 10) using Python</h2>
-                    <img src="robot5.jpg" alt="UR 10 Robot" class="project-image">
-                    <p>Explore how to control the Universal Robot 10 (Cobot) using Python.</p>
-                    <a href="project2.html" class="project-link">See Details</a>
+                <div class="buttons">
+                    <a class="btn btn-light" href="#manipulators">View projects</a>
+                    <a class="btn btn-outline" href="https://www.youtube.com/channel/UCpjHzuYZlY1eIwOpeeZvYiQ" target="_blank" rel="noopener">YouTube channel</a>
                 </div>
+            </div>
+        </section>
 
-                <div class="project-box">
-                    <h2>Control of a Planar Robots using ROS 2</h2>
-                    <img src="pl2.jpg" alt="Robot Manipulator" class="project-image">
-                    <p>Discover the motion planning and control of 2 DOF robot using ros 2 Humble and C++.</p>
-                    <a href="project3.html" class="project-link">See Details</a>
+        <section class="section" id="manipulators">
+            <div class="container">
+                <h2 class="section-title">Robot Manipulators</h2>
+                <p class="section-sub">Modeling, motion planning and control of robot arms.</p>
+                <div class="grid">
+                <a class="card" href="project1.html">
+                    <div class="thumb"><img src="robot6.jpg" alt="Motion Planning and Control of a 7 DOF Robot (Franka Emika Panda)"></div>
+                    <div class="body">
+                        <h3>Motion Planning and Control of a 7 DOF Robot (Franka Emika Panda)</h3>
+                        <p>Control of the Franka Emika Panda robot using C++ with an object-oriented programming approach.</p>
+                        <div class="chips"><span>C++</span><span>Motion planning</span></div>
+                        <span class="more">See details &rarr;</span>
+                    </div>
+                </a>
+                <a class="card" href="project2.html">
+                    <div class="thumb"><img src="robot5.jpg" alt="Modeling and Control of a 6 DOF Robot (UR10)"></div>
+                    <div class="body">
+                        <h3>Modeling and Control of a 6 DOF Robot (UR10)</h3>
+                        <p>Modeling and control of the Universal Robots UR10 cobot using Python.</p>
+                        <div class="chips"><span>Python</span><span>Modeling</span></div>
+                        <span class="more">See details &rarr;</span>
+                    </div>
+                </a>
+                <a class="card" href="project3.html">
+                    <div class="thumb"><img src="pl2.jpg" alt="Control of a Planar Robot using ROS 2"></div>
+                    <div class="body">
+                        <h3>Control of a Planar Robot using ROS 2</h3>
+                        <p>Motion planning and control of a 2 DOF robot using ROS 2 Humble and C++.</p>
+                        <div class="chips"><span>ROS 2 Humble</span><span>C++</span></div>
+                        <span class="more">See details &rarr;</span>
+                    </div>
+                </a>
                 </div>
+            </div>
+        </section>
 
-            
-                <div class="project-box">
-                    <h2>Realization and Controlling Three Tanks Coupled System using Data-Driven Control</h2>
-                    <img src="robot3.jpg" alt="Three Tanks Coupled System" class="project-image">
-                    <p>Explore the application of data-driven control techniques in controlling a three-tank coupled system.</p>
-                    <a href="project4.html" class="project-link">See Details</a>
+        <section class="section" id="industrial">
+            <div class="container">
+                <h2 class="section-title">Industrial Robots</h2>
+                <p class="section-sub">Simulation and programming of industrial robots.</p>
+                <div class="grid">
+                <a class="card" href="project10.html">
+                    <div class="thumb cover"><img src="fanuc.jpg" alt="Fanuc Projects"></div>
+                    <div class="body">
+                        <h3>Fanuc Projects</h3>
+                        <p>RoboGuide V10 simulations: Pick &amp; Place, plus Ethernet/IP and Modbus TCP/IP communication with Siemens TIA Portal V19. 3 videos.</p>
+                        <div class="chips"><span>RoboGuide V10</span><span>TIA Portal V19</span><span>Ethernet/IP</span><span>Modbus TCP/IP</span></div>
+                        <span class="more">See details &rarr;</span>
+                    </div>
+                </a>
+                <a class="card" href="project8.html">
+                    <div class="thumb cover"><img src="abb6620.png" alt="ABB RobotStudio"></div>
+                    <div class="body">
+                        <h3>ABB RobotStudio</h3>
+                        <p>RobotStudio projects with the ABB IRB 6620: gantries, path following, Smart Components, pick &amp; place and a mobile manipulator. 12 videos.</p>
+                        <div class="chips"><span>RobotStudio</span></div>
+                        <span class="more">See details &rarr;</span>
+                    </div>
+                </a>
+                <a class="card" href="project7.html">
+                    <div class="thumb"><img src="RobotDK.png" alt="RoboDK Projects"></div>
+                    <div class="body">
+                        <h3>RoboDK Projects</h3>
+                        <p>RoboDK Pro training projects: dispensing, palletizing, drilling, cutting, conveyors and gantry simulations. 10 videos.</p>
+                        <div class="chips"><span>RoboDK</span></div>
+                        <span class="more">See details &rarr;</span>
+                    </div>
+                </a>
                 </div>
+            </div>
+        </section>
 
-                <div class="project-box">
-                    <h2>Embedded System Project</h2>
-                    <img src="project6.jpeg" alt="Three Tanks Coupled System" class="project-image">
-                    <p>Using STM32 To read and display Card ID.</p>
-                    <a href="project6.html" class="project-link">See Details</a>
+        <section class="section" id="control">
+            <div class="container">
+                <h2 class="section-title">Control, Embedded &amp; Perception</h2>
+                <p class="section-sub">Control systems, microcontrollers and vision.</p>
+                <div class="grid">
+                <a class="card" href="project4.html">
+                    <div class="thumb cover"><img src="robot3.jpg" alt="Three Tanks Coupled System with Data-Driven Control"></div>
+                    <div class="body">
+                        <h3>Three Tanks Coupled System with Data-Driven Control</h3>
+                        <p>Building and controlling a three-tank coupled system using data-driven control techniques.</p>
+                        <div class="chips"><span>Data-driven control</span><span>LQR</span></div>
+                        <span class="more">See details &rarr;</span>
+                    </div>
+                </a>
+                <a class="card" href="project6.html">
+                    <div class="thumb cover"><img src="project6.jpeg" alt="Embedded System Project"></div>
+                    <div class="body">
+                        <h3>Embedded System Project</h3>
+                        <p>Reading and displaying a card ID using an STM32 microcontroller.</p>
+                        <div class="chips"><span>STM32</span></div>
+                        <span class="more">See details &rarr;</span>
+                    </div>
+                </a>
+                <a class="card" href="project9.html">
+                    <div class="thumb cover"><img src="visual.jpg" alt="Perception Project"></div>
+                    <div class="body">
+                        <h3>Perception Project</h3>
+                        <p>Estimating a robot's position and following a target using a camera.</p>
+                        <div class="chips"><span>Vision</span><span>Camera</span></div>
+                        <span class="more">See details &rarr;</span>
+                    </div>
+                </a>
                 </div>
+            </div>
+        </section>
 
-                <div class="project-box">
-                    <h2>Robot DK Project</h2>
-                    <img src="RobotDK.png" alt="UR 10 Robot" class="project-image">
-                    <p>Robot DK Pro Training Projects.</p>
-                    <a href="project7.html" class="project-link">See Details</a>
-                </div>
-
-                <div class="project-box">
-                    <h2>ABB RobotStudio</h2>
-                    <img src="abb6620.png" alt="UR 10 Robot" class="project-image">
-                    <p>ABB RobotStudio Projects.</p>
-                    <a href="project8.html" class="project-link">See Details</a>
-                </div>
-
-                <div class="project-box">
-                    <h2>Perception Project</h2>
-                    <img src="visual.jpg" alt="UR 10 Robot" class="project-image">
-                    <p>Estimate robot position and follow a target based on camera.</p>
-                    <a href="project9.html" class="project-link">See Details</a>
-                </div>
-
-            </section>
-
-            <section class="coming-soon">
-                <h2>New Project</h2>
-                <div class="coming-box">
-                    <img src="soon.jpg" alt="Coming Soon" class="coming-image">
-                    <div class="coming-text">
-                        <h3>teleoperation</h3>
-                        <p>Motion control of a robot manipulator through teleoperation</p>
-                        <a href="project5.html" class="project-link">See Details</a>
+        <section class="section" id="new">
+            <div class="container">
+                <h2 class="section-title">New Project</h2>
+                <p class="section-sub">What I am working on now.</p>
+                <div class="featured">
+                    <img src="soon.jpg" alt="Teleoperation">
+                    <div class="body">
+                        <span class="badge">In progress</span>
+                        <h3>Teleoperation</h3>
+                        <p>Motion control of a robot manipulator through teleoperation, using a Phantom Omni with ROS 2 Humble.</p>
+                        <div class="chips"><span>ROS 2 Humble</span><span>Phantom Omni</span><span>Cobot</span></div>
+                        <a class="more" href="project5.html">See details &rarr;</a>
                     </div>
                 </div>
-            </section>
-        </div>
+            </div>
+        </section>
     </main>
 
     <footer>
         <div class="container">
-            <h2>Created by Tarek ABBES</h2>
+            <a href="https://github.com/Tarek-ABBES" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://www.youtube.com/channel/UCpjHzuYZlY1eIwOpeeZvYiQ" target="_blank" rel="noopener">YouTube</a>
+            <p>Created by Tarek ABBES</p>
         </div>
     </footer>
 </body>

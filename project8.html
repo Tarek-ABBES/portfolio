@@ -3,186 +3,97 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ABB RobotStudio Project</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 0;
-            padding: 0;
-            background-color: #f4f4f4;
-            color: #333;
-        }
-
-        header {
-            background-color: #555;
-            color: #fff;
-            padding: 20px 0;
-            text-align: center;
-        }
-
-        header h1 {
-            margin: 0;
-            font-size: 24px;
-        }
-
-        .container {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 20px;
-        }
-
-        .detail {
-            background: #fff;
-            padding: 20px;
-            border-radius: 8px;
-            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-            margin-bottom: 20px;
-        }
-
-        .project-description h2 {
-            margin-bottom: 10px;
-        }
-
-        .features {
-            margin-top: 10px;
-        }
-
-        .image-scroll {
-            display: flex;
-            overflow-x: auto;
-            gap: 15px;
-            padding: 15px;
-            background: #fafafa;
-            border-radius: 8px;
-            box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.1);
-        }
-
-        .image-scroll img {
-            width: 200px;
-            height: 150px;
-            object-fit: cover;
-            border-radius: 8px;
-            transition: transform 0.3s ease;
-            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
-        }
-
-        .image-scroll img:hover {
-            transform: scale(1.05);
-        }
-
-        .image-scroll::-webkit-scrollbar {
-            height: 10px;
-        }
-
-        .image-scroll::-webkit-scrollbar-track {
-            background: #f4f4f4;
-            border-radius: 5px;
-        }
-
-        .image-scroll::-webkit-scrollbar-thumb {
-            background: #888;
-            border-radius: 5px;
-        }
-
-        .image-scroll::-webkit-scrollbar-thumb:hover {
-            background: #555;
-        }
-
-        footer {
-            text-align: center;
-            background-color: #555;
-            color: #fff;
-            padding: 10px 0;
-            margin-top: 20px;
-        }
-    </style>
+    <title>ABB RobotStudio Projects | Tarek ABBES</title>
+    <link rel="stylesheet" href="site.css">
 </head>
 <body>
-    <header>
-        <h1>ABB RobotStudio Project</h1>
+    <header class="topbar">
+        <div class="container">
+            <a class="brand" href="index.html">Tarek ABBES</a>
+            <nav>
+                <a href="index.html#manipulators">Robot Manipulators</a>
+                <a href="index.html#industrial">Industrial Robots</a>
+                <a href="index.html#control">Control &amp; Embedded</a>
+                <a href="index.html#new">New Project</a>
+            </nav>
+        </div>
     </header>
 
     <main>
-        <div class="container detail">
-            <div class="project-description">
-                <h2>Project Description</h2>
-                <p>
-                    During my internship, I worked on these projects while learning how to use RobotStudio.
-                     For hands-on experience with the real robot,
-                     the TCP coordinates and work object frame were calculated online using the actual robot
-                </p>
-
-                <h3>Features:</h3>
-                <div class="features">
-                    <P>External Axis</P>
-                    <p>Curve follow path</p>
-                    <p>Pick & Place</p>
-                    <p>Attach Detach</p>
-                    <p>Simulate Mobile robot</p>
-                    
-
-                </div>
-
-                <h3>Watch the Demo:</h3>
-
-                <iframe 
-                    width="100%" 
-                    height="315" 
-                    src="https://youtube.com/embed/6dMDJa8yYmc?feature=shared" 
-                    frameborder="0" 
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
-                    allowfullscreen>
-                </iframe>
-                 <iframe 
-                    width="100%" 
-                    height="315" 
-                    src="https://youtube.com/embed/oVkqh9h2N90?feature=shared" 
-                    frameborder="0" 
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
-                    allowfullscreen>
-                </iframe>
-                  </iframe>
-                 <iframe 
-                    width="100%" 
-                    height="315" 
-                    src="https://www.youtube.com/embed/tWpuDkXleXI?si=9UoWLfCQvj6ga5K-" 
-                    frameborder="0" 
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
-                    allowfullscreen>
-                </iframe>
-                <iframe 
-                    width="100%" 
-                    height="315" 
-                    src="https://www.youtube.com/embed/MawzPCvvD2w?si=hHUiTuz8AqFHAgz4" 
-                    frameborder="0" 
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
-                    allowfullscreen>
-                </iframe>
-
-                 <iframe 
-                    width="100%" 
-                    height="315" 
-                    src="https://www.youtube.com/embed/2Kzk_6_9l98?si=iiJjiCz8MC8u46FR" 
-                    frameborder="0" 
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
-                    allowfullscreen>
-                </iframe>
-
-                <iframe 
-                    width="100%" 
-                    height="315" 
-                    src="https://www.youtube.com/embed/e4kFcGeQyjo?si=hj2Ow2QjiTb0FzSl" 
-                    frameborder="0" 
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
-                    allowfullscreen>
-                </iframe>
-                
+        <section class="page-head">
+            <div class="container">
+                <a class="back" href="index.html#industrial">&larr; All projects</a>
+                <h1>ABB RobotStudio Projects</h1>
+                <p>During my internship I worked on these projects while learning RobotStudio. For hands-on experience with the real robot, the TCP coordinates and work object frame were calculated online using the actual ABB IRB 6620.</p>
+                <div class="chips"><span>RobotStudio</span><span>ABB IRB 6620</span><span>Smart Components</span><span>External axis</span><span>Path following</span><span>Pick &amp; Place</span><span>Mobile manipulator</span></div>
             </div>
-        </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <h2 class="section-title">Videos</h2>
+                <p class="section-sub">12 videos</p>
+                <div class="videos">
+                    <div class="video">
+                        <div class="frame"><iframe src="https://www.youtube.com/embed/6dMDJa8yYmc" title="Circle path with the real robot" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+                        <h3>Circle path with the real robot</h3>
+                    </div>
+                    <div class="video">
+                        <div class="frame"><iframe src="https://www.youtube.com/embed/oVkqh9h2N90" title="Rectangle path using the ABB IRB 6620" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+                        <h3>Rectangle path using the ABB IRB 6620</h3>
+                    </div>
+                    <div class="video">
+                        <div class="frame"><iframe src="https://www.youtube.com/embed/tWpuDkXleXI" title="Robotic cell simulation" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+                        <h3>Robotic cell simulation</h3>
+                    </div>
+                    <div class="video">
+                        <div class="frame"><iframe src="https://www.youtube.com/embed/MawzPCvvD2w" title="2 axis gantry simulation" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+                        <h3>2 axis gantry simulation</h3>
+                    </div>
+                    <div class="video">
+                        <div class="frame"><iframe src="https://www.youtube.com/embed/2Kzk_6_9l98" title="3 axis on-track gantry simulation (RobotStudio 2025)" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+                        <h3>3 axis on-track gantry simulation (RobotStudio 2025)</h3>
+                    </div>
+                    <div class="video">
+                        <div class="frame"><iframe src="https://www.youtube.com/embed/e4kFcGeQyjo" title="Mobile manipulator" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+                        <h3>Mobile manipulator</h3>
+                    </div>
+                    <div class="video">
+                        <div class="frame"><iframe src="https://www.youtube.com/embed/kgxdeCBQ1YI" title="Pick and place" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+                        <h3>Pick and place</h3>
+                    </div>
+                    <div class="video">
+                        <div class="frame"><iframe src="https://www.youtube.com/embed/tnAZkqXiHFs" title="Pick and place 2" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+                        <h3>Pick and place 2</h3>
+                    </div>
+                    <div class="video">
+                        <div class="frame"><iframe src="https://www.youtube.com/embed/OQkNgLeqDrw" title="Parts pick &amp; place using Smart Components (I/O signals and a sensor)" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+                        <h3>Parts pick &amp; place using Smart Components (I/O signals and a sensor)</h3>
+                    </div>
+                    <div class="video">
+                        <div class="frame"><iframe src="https://www.youtube.com/embed/g7B2p7-DQ2w" title="Tool changing using Smart Components" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+                        <h3>Tool changing using Smart Components</h3>
+                    </div>
+                    <div class="video">
+                        <div class="frame"><iframe src="https://www.youtube.com/embed/zPoUNXKUrlc" title="Creating a collision-free path" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+                        <h3>Creating a collision-free path</h3>
+                    </div>
+                    <div class="video">
+                        <div class="frame"><iframe src="https://www.youtube.com/embed/YPMJrtt8g4c" title="Rotating a part into the right pick orientation relative to the gripper" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+                        <h3>Rotating a part into the right pick orientation relative to the gripper</h3>
+                    </div>
+                </div>
+                <p class="playlist-link"><a href="https://www.youtube.com/playlist?list=PLXF8pNytWsUDBQYPERuva0AraFehwTehL" target="_blank" rel="noopener">Robot Studio 2025 playlist on YouTube</a></p>
+            </div>
+        </section>
     </main>
 
     <footer>
-        <p>Created by Tarek ABBES</p>
+        <div class="container">
+            <a href="https://github.com/Tarek-ABBES" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://www.youtube.com/channel/UCpjHzuYZlY1eIwOpeeZvYiQ" target="_blank" rel="noopener">YouTube</a>
+            <p>Created by Tarek ABBES</p>
+        </div>
     </footer>
 </body>
 </html>
